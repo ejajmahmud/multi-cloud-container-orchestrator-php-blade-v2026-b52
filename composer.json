@@ -1,0 +1,8 @@
+{
+  "name": "enterprise/multi-cloud-container-orchestrator-php-blade-v2026-b52",
+  "description": "Multi-Cloud Serverless Container Orchestrator - PHP / Native Blade UI & Modular Engine",
+  "type": "project",
+  "require": {
+    "php": "^8.2"
+  }
+}
